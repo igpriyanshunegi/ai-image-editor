@@ -60,6 +60,7 @@ export async function POST(request) {
     return NextResponse.json({
       success: true,
       url: uploadResponse.url,
+      transformedUrl: uploadResponse.url + "?tr=e-bgremove",
       thumbnailUrl: thumbnailUrl,
       fileId: uploadResponse.fileId,
       width: uploadResponse.width,
